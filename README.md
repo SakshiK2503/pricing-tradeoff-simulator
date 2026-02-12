@@ -1,5 +1,10 @@
 # AI Pricing Trade-off Simulator — Praxis 2.0 Prototype
 
+## 🔗 Live Demo
+
+https://pricing-tradeoff-simulator-kmyjvkyhhpkolzpnp2342u.streamlit.app/
+
+
 ## Overview
 
 Retail pricing decisions involve trade-offs between demand, margin, discounting, and visibility. Managers often rely on static rules or intuition without tools to explore scenario impacts.
@@ -27,7 +32,6 @@ We built an interactive pricing simulator that:
 - Enables scenario-based decision exploration
 
 
-
 ## Dataset Used
 
 Provided retail product dataset including:
@@ -52,7 +56,6 @@ demand_proxy = log(rating_count) × rating × (1 + discount_fraction)
 This approximates engagement-weighted demand sensitivity.
 
 
-
 ## ML Component
 
 Model: Random Forest Regressor
@@ -72,7 +75,6 @@ Purpose:
 Estimate demand response under pricing scenarios.
 
 
-
 ## GenAI Component
 
 A GenAI reasoning layer converts model outputs into executive-style pricing insights and strategy recommendations.
@@ -85,11 +87,9 @@ It interprets:
 and produces business-ready narratives for non-technical users.
 
 
-
 ## System Architecture
 
 Dataset → Cleaning → Feature Engineering → Demand Proxy → ML Model → Scenario Simulator → Sensitivity Curves → GenAI Insight Layer → Streamlit Dashboard
-
 
 
 ## Features
@@ -101,7 +101,6 @@ Dataset → Cleaning → Feature Engineering → Demand Proxy → ML Model → S
 - AI business recommendations
 - Scenario comparison
 - Visual decision support dashboard
-
 
 
 ## Interpretability & Decision Support
@@ -135,7 +134,6 @@ Designed for decision-maker usability.
 - Margin modeled as proxy
 
 
-
 ## Business Feasibility
 
 This prototype can evolve into:
@@ -146,8 +144,6 @@ This prototype can evolve into:
 - category strategy advisor
 
 It reduces pricing guesswork and improves scenario evaluation speed.
-
-
 
 ## How to Run
 
